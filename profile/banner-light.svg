@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+  <title>Your things, under your control</title>
+  <desc>A lamp, a speaker, a camera and a thermostat let go of lines that lead far away, and connect to a person instead.</desc>
+  <style>
+    .away { stroke-dasharray: 1; stroke-dashoffset: -1; opacity: 0; animation: leave .7s ease-in both }
+    .home { stroke-dasharray: 1; animation: arrive .9s ease-out both }
+    .light { animation: wake .3s ease-out both }
+    .you { animation: greet .5s ease-out 3.3s both }
+    @keyframes leave { from { stroke-dashoffset: 0; opacity: 1 } 99% { opacity: 1 } to { stroke-dashoffset: -1; opacity: 0 } }
+    @keyframes arrive { from { stroke-dashoffset: 1; opacity: 0 } 1% { opacity: 1 } to { stroke-dashoffset: 0; opacity: 1 } }
+    @keyframes wake { from { fill: #a9acad } to { fill: #1f9d42 } }
+    @keyframes greet { from { stroke: #7a7d7e } to { stroke: #1b1c1c } }
+    @media (prefers-reduced-motion: reduce) { .away, .home, .light, .you { animation: none } }
+  </style>
+  <clipPath id="card"><rect x="2" y="2" width="1196" height="396" rx="23"/></clipPath>
+  <rect x="1" y="1" width="1198" height="398" rx="24" fill="#f7f7f5" stroke="#dcdcd8" stroke-width="2"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" clip-path="url(#card)">
+    <g stroke="#7a7d7e"><path class="away" style="animation-delay:0.90s" pathLength="1" d="M180 88C180 50 154 40 154 0"/><path class="away" style="animation-delay:1.04s" pathLength="1" d="M390 88C390 50 364 40 364 0"/><path class="away" style="animation-delay:1.18s" pathLength="1" d="M810 88C810 50 836 40 836 0"/><path class="away" style="animation-delay:1.32s" pathLength="1" d="M1020 88C1020 50 1046 40 1046 0"/></g>
+    <g stroke="#7a7d7e"><path class="home" style="animation-delay:1.70s" pathLength="1" d="M180 182C180 236 220 256 280 256H520C560 256 578 236 578 196"/><path class="home" style="animation-delay:1.88s" pathLength="1" d="M390 182C390 226 468 226 468 183S500 140 542 140"/><path class="home" style="animation-delay:2.06s" pathLength="1" d="M810 182C810 226 732 226 732 183S700 140 658 140"/><path class="home" style="animation-delay:2.24s" pathLength="1" d="M1020 182C1020 236 980 256 920 256H680C640 256 622 236 622 196"/></g>
+    <g transform="translate(180 140)"><g fill="#ffffff" stroke="#1b1c1c"><path d="M-30 -8L-17 -44H17L30 -8Z"/><path d="M0 -8V38M-20 38H20"/></g><circle class="light" style="animation-delay:2.60s" cx="0" cy="14" r="4.5" fill="#1f9d42"/></g><g transform="translate(390 140)"><g fill="#ffffff" stroke="#1b1c1c"><rect x="-27" y="-44" width="54" height="84" rx="10"/><circle cy="14" r="15"/><circle cy="14" r="4"/><circle cy="-20" r="7"/></g><circle class="light" style="animation-delay:2.78s" cx="17" cy="-34" r="4.5" fill="#1f9d42"/></g><g transform="translate(810 140)"><g fill="#ffffff" stroke="#1b1c1c"><circle cy="-12" r="31"/><circle cy="-12" r="13"/><path d="M-11 18L-17 38H17L11 18"/></g><circle class="light" style="animation-delay:2.96s" cx="0" cy="-34" r="4.5" fill="#1f9d42"/></g><g transform="translate(1020 140)"><g fill="#ffffff" stroke="#1b1c1c"><circle cy="-2" r="42"/><circle cy="-2" r="30"/><path d="M0 -2L13 -17"/></g><circle class="light" style="animation-delay:3.14s" cx="0" cy="20" r="4.5" fill="#1f9d42"/></g>
+    <g class="you" transform="translate(600 140)" stroke="#1b1c1c" fill="#ffffff">
+      <circle r="56"/>
+      <path d="M-29 33C-27 8 27 8 29 33" fill="none"/>
+      <circle cy="-14" r="16"/>
+    </g>
+  </g>
+  <text x="600" y="324" font-size="44" font-weight="650" letter-spacing="-.8" fill="#1b1c1c">Your things, under your control</text>
+  <text x="600" y="361" font-size="21" fill="#7a7d7e">Open source software for what you already own</text>
+</svg>
