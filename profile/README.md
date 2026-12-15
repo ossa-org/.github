@@ -12,10 +12,17 @@ We make software that gives the control back.
 
 <br>
 
-### [Open Robot](https://github.com/ossa-org/open-robot)
+### Projects
 
-Your Roomba or Braava, from your desktop.<br>
-Control, a live map and a cleaning heatmap, on your own network.
+| Project | What it does |
+| --- | --- |
+| [Open Home](https://github.com/ossa-org/open-home) | A portal for the things in your home, on your own machine: dashboards, plugins and access for everyone in the house |
+| [Open Robot](https://github.com/ossa-org/open-robot) | Your Roomba or Braava: control, a live map and a cleaning heatmap. A plugin of Open Home and a desktop app |
+| [Open Hue](https://github.com/ossa-org/open-hue) | Philips Hue lights, plugs and sensors, straight from the bridge. A plugin of Open Home |
+| [Open Weather](https://github.com/ossa-org/open-weather) | The weather, the air and warnings, from the providers you choose. A plugin of Open Home |
+| [Open MikroTik](https://github.com/ossa-org/open-mikrotik) | Traffic, ports and load of a MikroTik router. A plugin of Open Home |
+| [Open Home SDK](https://github.com/ossa-org/open-home-sdk) | For writing your own plugin: one app that runs in Open Home and on its own |
+| [Plugin template](https://github.com/ossa-org/open-home-plugin-template) | A plugin to start from, built on the SDK |
 
 <br>
 
